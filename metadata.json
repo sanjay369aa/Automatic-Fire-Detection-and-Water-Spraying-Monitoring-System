@@ -1,0 +1,6 @@
+{
+  "name": "Automatic Fire Detection and Water Spraying Monitoring System",
+  "description": "IoT-based real-time fire detection, automatic water pump spraying, sensor data telemetry, C++ serial bridge, PHP & MySQL API, and Arduino UNO monitoring dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

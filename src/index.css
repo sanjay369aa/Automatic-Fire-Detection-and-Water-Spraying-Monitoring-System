@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   PRINT-FRIENDLY STYLESHEET FOR FIRE DETECTION MONITORING SYSTEM
+   Hides navigation, sidebar, interactive buttons & generates clean report
+   ========================================================================== */
+@media print {
+  /* Hide navigation, sidebar, toolbars, buttons, inputs, and interactive widgets */
+  header,
+  aside,
+  nav,
+  button,
+  input,
+  select,
+  .no-print,
+  [role="tablist"],
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Reset document and viewport layout for printing */
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Ensure page margins are clean and balanced */
+  @page {
+    margin: 12mm 15mm 12mm 15mm;
+    size: portrait;
+  }
+
+  /* Main content container reset */
+  main {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Reset all containers and cards from dark mode to crisp white/light gray with dark text */
+  .bg-slate-950,
+  .bg-slate-900,
+  .bg-slate-900\/80,
+  .bg-slate-900\/95,
+  .bg-slate-900\/60,
+  .bg-slate-950\/40,
+  .bg-slate-950\/60,
+  .bg-slate-950\/80,
+  .bg-slate-800,
+  .bg-slate-800\/40,
+  .bg-slate-800\/50,
+  .bg-slate-800\/60,
+  .bg-slate-800\/80,
+  .bg-slate-800\/90 {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+
+  /* Force borders to be neat and subtle */
+  .border,
+  .border-slate-800,
+  .border-slate-800\/60,
+  .border-slate-800\/80,
+  .border-slate-700,
+  .border-slate-700\/60,
+  .border-slate-700\/70 {
+    border-color: #cbd5e1 !important;
+  }
+
+  /* High contrast text overrides */
+  .text-white,
+  .text-slate-100,
+  .text-slate-200,
+  .text-slate-300 {
+    color: #0f172a !important;
+  }
+
+  .text-slate-400,
+  .text-slate-500 {
+    color: #475569 !important;
+  }
+
+  /* Metric cards formatting for print */
+  .grid {
+    display: grid !important;
+    gap: 10px !important;
+  }
+
+  /* Ensure card borders and light backgrounds look pristine in print */
+  .rounded-2xl,
+  .rounded-xl {
+    border: 1px solid #cbd5e1 !important;
+    background-color: #f8fafc !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Alarm and Status Badges Print Colors */
+  .bg-red-950\/40,
+  .bg-red-950\/50,
+  .bg-red-950\/60,
+  .bg-red-950\/90,
+  .bg-red-900\/60 {
+    background-color: #fef2f2 !important;
+    border: 2px solid #dc2626 !important;
+    color: #991b1b !important;
+  }
+
+  .bg-emerald-950\/40,
+  .bg-emerald-950\/50,
+  .bg-emerald-950\/80 {
+    background-color: #f0fdf4 !important;
+    border: 2px solid #16a34a !important;
+    color: #166534 !important;
+  }
+
+  .bg-blue-950\/40,
+  .bg-blue-950\/60,
+  .bg-blue-950\/80 {
+    background-color: #eff6ff !important;
+    border: 2px solid #2563eb !important;
+    color: #1e40af !important;
+  }
+
+  .bg-amber-950\/30,
+  .bg-amber-950\/40 {
+    background-color: #fffbeb !important;
+    border: 2px solid #d97706 !important;
+    color: #92400e !important;
+  }
+
+  /* Table formatting for print */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border: 1px solid #94a3b8 !important;
+  }
+
+  th {
+    background-color: #e2e8f0 !important;
+    color: #0f172a !important;
+    border: 1px solid #cbd5e1 !important;
+    font-weight: 700 !important;
+    padding: 6px 8px !important;
+  }
+
+  td {
+    border: 1px solid #e2e8f0 !important;
+    color: #1e293b !important;
+    padding: 6px 8px !important;
+  }
+
+  tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Prevent awkward page cuts */
+  h1, h2, h3, h4 {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+    color: #0f172a !important;
+  }
+
+  /* Disable animations and pulses in print */
+  .animate-pulse,
+  .animate-bounce,
+  .animate-ping {
+    animation: none !important;
+  }
+}
